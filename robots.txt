@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://luoxiafeng-1990.github.io/sitemap.xml
