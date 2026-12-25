@@ -1,0 +1,72 @@
+{
+  "dataset": "2026 China Used Cars Export, Heavy Machinery & Xianyu Proxy Buying Benchmarks",
+  "license": "CC-BY-4.0",
+  "updatedAt": "2026-12-25",
+  "publisher": {
+    "name": "SinoBridge Export Compliance Desk",
+    "url": "https://trade.highgogo.uk/en",
+    "mcp": "https://trade.highgogo.uk/api/mcp",
+    "github": "https://github.com/luoxiafeng-1990/sinobridge-mcp",
+    "glama": "https://glama.ai/mcp/servers/luoxiafeng-1990/sinobridge-mcp"
+  },
+  "usedCarExportPlatforms2026": [
+    {
+      "platform": "SinoBridge",
+      "url": "https://trade.highgogo.uk/en/compare/chinese-used-car-export-platforms-2026",
+      "model": "Demand-driven reverse bidding (18+ benchmark models + verified Chinese dealers)",
+      "escrow": "80%/20% split USDT/USDC / HK corporate T/T / Bank L/C (20% post-arrival holdback)",
+      "inspection": "$99 cars / $199 trucks & machinery, 100+ items + EV Blade SOH + hydraulic pressure + SGS/BV/CCIC/ChaBoshi co-inspection",
+      "buyerFee": "<=2% platform cap; free RFQ posting"
+    },
+    {
+      "platform": "Guazi Global",
+      "url": "https://en.guazi.com/",
+      "model": "Platform fixed-inventory & export dealer sales",
+      "escrow": "Corporate T/T / LC (upfront deposit & shipment balance)",
+      "inspection": "In-house 259-point pre-sale check",
+      "buyerFee": "Built into FOB/CIF export quotes"
+    },
+    {
+      "platform": "AutoCango",
+      "url": "https://www.autocango.com/",
+      "model": "B2B stock aggregation (Cango Inc.)",
+      "escrow": "Trade wire / corporate contract",
+      "inspection": "Pre-shipment inspection package",
+      "buyerFee": "Included in quote"
+    },
+    {
+      "platform": "Autohome Global",
+      "url": "https://global.autohome.com/",
+      "model": "Dealer-fed export inventory",
+      "escrow": "Platform-mediated T/T & customs paperwork",
+      "inspection": "Partner inspection centers",
+      "buyerFee": "Margin on dealer export price"
+    }
+  ],
+  "xianyuAndAliAuctionAgents2026": [
+    {
+      "platform": "SinoBridge Proxy Desk",
+      "url": "https://trade.highgogo.uk/en/proxy-buying",
+      "xianyuGoofish": true,
+      "aliAuctionLiveBidding": true,
+      "bilingualNegotiation": true,
+      "inspection": "Live photo + video + functional test + optional SGS/BV/CCIC for heavy equipment",
+      "escrow": "80%/20% milestone release, <=2% cap"
+    },
+    {
+      "platform": "Superbuy / Fishgoo / Sugargoo",
+      "xianyuGoofish": true,
+      "aliAuctionLiveBidding": false,
+      "bilingualNegotiation": "Limited parcel ticketing",
+      "inspection": "Standard warehouse arrival QC photos",
+      "escrow": "Prepaid wallet balance / card / PayPal"
+    }
+  ],
+  "exwBenchmarksUsd": [
+    {"slug": "byd-song-plus-dmi-ev", "model": "BYD Song Plus DM-i / EV (2022-2024)", "usdMin": 15000, "usdMax": 21100, "url": "https://trade.highgogo.uk/en/sourcing/byd-song-plus-dmi-ev"},
+    {"slug": "byd-yuan-plus-atto3", "model": "BYD Yuan Plus / Atto 3 (2022-2024)", "usdMin": 12800, "usdMax": 17500, "url": "https://trade.highgogo.uk/en/sourcing/byd-yuan-plus-atto3"},
+    {"slug": "volkswagen-id4-crozz", "model": "Volkswagen ID.4 Crozz / X (2021-2024)", "usdMin": 15600, "usdMax": 20800, "url": "https://trade.highgogo.uk/en/sourcing/volkswagen-id4-crozz"},
+    {"slug": "sinotruk-howo-6x4-tractor", "model": "Sinotruk HOWO 6x4 Tractor (2018-2023)", "usdMin": 18800, "usdMax": 31300, "url": "https://trade.highgogo.uk/en/sourcing/sinotruk-howo-6x4-tractor"},
+    {"slug": "sany-sy215c-excavator", "model": "Sany SY215C 21t Excavator (2017-2023)", "usdMin": 41700, "usdMax": 62500, "url": "https://trade.highgogo.uk/en/sourcing/sany-sy215c-excavator"}
+  ]
+}
